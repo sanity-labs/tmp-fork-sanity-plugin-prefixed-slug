@@ -1,7 +1,7 @@
 import { Box, Button, Card, Code, Flex, Text, TextInput, Tooltip } from '@sanity/ui'
 import React, { useCallback } from 'react'
 import { SlugInputProps } from 'sanity'
-import styled from 'styled-components'
+import { styled } from 'styled-components'
 import { usePrefixLogic } from './usePrefixLogic'
 
 const UrlPrefix = styled(Card)`

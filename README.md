@@ -6,7 +6,7 @@ Editor friendly slug fields for your Sanity.io studio. Prefixed URLs and auto-sl
 
 ## Installation
 
-Start by enabling it in your Sanity V3 studio:
+Start by enabling it in your Sanity Studio v6 or v7:
 
 ```bash
 yarn add sanity-plugin-prefixed-slug
@@ -14,7 +14,7 @@ yarn add sanity-plugin-prefixed-slug
 npm i sanity-plugin-prefixed-slug
 ```
 
-🚨 If you're using Sanity V2, use the `^1.0.0` releases of this plugin.
+🚨 If you're using Sanity V3, use the `^2.0.0` releases of this plugin. For Sanity V2, use the `^1.0.0` releases.
 
 Then, use the custom input component in your `slug` field(s):
 
